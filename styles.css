@@ -1812,3 +1812,5 @@ summary {
     grid-template-columns: 1fr;
   }
 }
+
+picture{display:contents}
